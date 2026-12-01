@@ -1,4 +1,4 @@
-.counter {
+/* .counter {
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
@@ -105,7 +105,7 @@
 }
 
 #next-steps ul {
-  list-style: none;
+  list-className: none;
   padding: 0;
   display: flex;
   gap: 8px;
@@ -181,4 +181,101 @@
     right: 0;
     border-right-color: var(--border);
   }
+} */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+ background-image: url('./assets/electric_hub.jpg'); /* placed in frontend public/images/ev-bg.jpg */
+  background-size: cover;
+   background-color: #f4f6f9;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+.heading {
+  margin: 0 0 6px;
+  font-size: 24px;
+  color: #111827;
+}
+
+.subheading {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.label {
+  flex: 0 0 auto;
+  margin-bottom: 2px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.error {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #dc2626;
+}
+
+.alertError {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.alertSuccess {
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  background-color: #f0fdf4;
+  color: #15803d;
+  font-size: 13px;
+}
+
+.button {
+  width: 100%;
+  padding: 11px 16px;
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #111827;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
 }
