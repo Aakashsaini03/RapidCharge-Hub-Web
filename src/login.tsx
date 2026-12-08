@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useRef, useState, type FormEvent } from 'react';
 import './login.css';
 import { useNavigate, Link } from 'react-router-dom';
 
@@ -36,6 +36,15 @@ function Login() {
   // UI Feedback State
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+
+  // Forgot Password State
+  const [otpDigits, setOtpDigits] = useState<string[]>(['', '', '', '', '', '']);
+  const [resetSessionToken, setResetSessionToken] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
+  const [showResetPassword, setShowResetPassword] = useState(false);
+  const [resendCooldown, setResendCooldown] = useState(0);
+  const otpRefs = useRef<Array<HTMLInputElement | null>>([]);
 
   // -------------------------------------------------------------
   // STEP 1: Role, Email & Password Submission

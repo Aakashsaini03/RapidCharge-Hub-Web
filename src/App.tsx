@@ -8,14 +8,17 @@ import Dashboard, {
   OwnerStationsDashboard,
   AdminDashboard,
 } from './dashboard';
+import NearbyStationSearch from './finsnearbystation';
 function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/signup" element={<Signup />} />
       <Route path="/login" element={<Login />} />
+      <Route path="/stations" element={<NearbyStationSearch />} />
       {/* Role-Specific Routes */}
       <Route element={<ProtectedRoute allowedRoles={['DRIVER']} />}>
+        
         <Route path="/dashboard" element={<DriverDashboard />} />
       </Route>
 
@@ -29,7 +32,9 @@ function App() {
 
       {/* Optional single catch-all route if you want one URL for all roles */}
       <Route path="/portal" element={<Dashboard />} />
+    
     </Routes>
+    
   );
 }
 
